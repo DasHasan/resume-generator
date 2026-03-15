@@ -18,10 +18,78 @@ async function compressImageBitmap(imgElement) {
   imgElement.src = canvas.toDataURL('image/jpeg', QUALITY);
 }
 
-const photo = document.querySelector('.photo');
+function renderSidebar(sidebar, data) {
+  sidebar.innerHTML = `
+    <div class="sidebar-header">
+      <h1 class="name">${data.name}</h1>
+      <p class="job-title">${data.jobTitle}</p>
+    </div>
 
-if (photo.complete) {
-  compressImageBitmap(photo);
-} else {
-  photo.addEventListener('load', () => compressImageBitmap(photo));
+    <div class="photo-wrap">
+      <img class="photo" src="${data.photo}" alt="Profile photo" />
+    </div>
+
+    <ul class="contact-list">
+      ${data.contact.map(c => `
+        <li>
+          <i class="icon ${c.icon}"></i>
+          <span>${c.text}</span>
+        </li>
+      `).join('')}
+    </ul>
+
+    <div class="section-header">
+      <i class="section-icon fa-solid fa-graduation-cap"></i>
+      AUSBILDUNG
+    </div>
+
+    <div class="education-list">
+      ${data.education.map(e => `
+        <div class="edu-item">
+          <h3 class="edu-degree">${e.degree}</h3>
+          <p class="edu-school">${e.school}</p>
+          <p class="edu-meta">${e.meta}</p>
+          ${e.bullets ? `<ul class="edu-bullets">${e.bullets.map(b => `<li>${b}</li>`).join('')}</ul>` : ''}
+        </div>
+      `).join('')}
+    </div>
+  `;
+
+  const photo = sidebar.querySelector('.photo');
+  if (photo.complete) {
+    compressImageBitmap(photo);
+  } else {
+    photo.addEventListener('load', () => compressImageBitmap(photo));
+  }
 }
+
+function renderContent(content, data) {
+  content.innerHTML = `
+    <div class="section-header">
+      <i class="section-icon fa-solid fa-briefcase"></i>
+      BERUFSERFAHRUNG
+    </div>
+
+    <div class="experience-list">
+      ${data.experience.map(e => `
+        <div class="exp-item">
+          <h3 class="exp-company">${e.company}</h3>
+          <p class="exp-role">${e.role}</p>
+          <p class="exp-meta">${e.meta}</p>
+          <p class="exp-description">${e.description}</p>
+        </div>
+      `).join('')}
+    </div>
+  `;
+}
+
+async function init() {
+  const data = await fetch('resume.json').then(r => r.json());
+
+  document.title = `Resume – ${data.name}`;
+
+  renderSidebar(document.querySelector('.sidebar'), data);
+  renderContent(document.querySelector('.content'), data);
+}
+
+init();

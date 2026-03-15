@@ -1,0 +1,68 @@
+{
+  "name": "Hasan Celik",
+  "jobTitle": "Software Engineer | The client lies. The server knows.",
+  "photo": "image.jpg",
+  "contact": [
+    { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
+    { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
+    { "icon": "fa-solid fa-location-dot",    "text": "Tarpenbekstraße 62, 20251 Hamburg" },
+    { "icon": "fa-brands fa-linkedin",       "text": "linkedin.com/in/hasan-celik-412681117" },
+    { "icon": "fa-brands fa-xing",           "text": "xing.com/profile/Hasan_Celik80" },
+    { "icon": "fa-brands fa-github",         "text": "github.com/DasHasan" },
+    { "icon": "fa-solid fa-cake-candles",    "text": "18.11.1992" }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science - Informatik",
+      "school": "Carl von Ossietzky Universität",
+      "meta": "2015 – 2021 | Oldenburg",
+      "bullets": [
+        "Schwerpunkt: Verteilte Systeme und Microservices",
+        "Bachelorarbeit: \"Verarbeitung großer Datenmengen mit Apache Kafka und Odysseus\"",
+        "Tutor für Java-Programmierkurs"
+      ]
+    },
+    {
+      "degree": "Fachhochschulreife - Fachoberschule Technik",
+      "school": "BBS Ammerland",
+      "meta": "2014 – 2015 | Bad Zwischenahn"
+    },
+    {
+      "degree": "Ausbildung - Informationstechnischer Assistent",
+      "school": "BBS Ammerland",
+      "meta": "2012 – 2014 | Bad Zwischenahn"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Hellmann Worldwide Logistics",
+      "role": "Senior Softwareentwickler",
+      "meta": "05.2025 | Hamburg",
+      "description": "Modernisierung der Fakturierungssoftware von IBM iSeries auf eine moderne Enterprise-Fullstack-Architektur. Fullstack-Entwicklung mit modernen Web-Technologien sowie Konzeption und Umsetzung von Cloud-Architekturen und DevOps-Praktiken. Enge Zusammenarbeit mit internationalen Teams in agilen Entwicklungsprozessen."
+    },
+    {
+      "company": "vrame Consult GmbH",
+      "role": "Softwareentwickler",
+      "meta": "07.2022 – 05.2025 | Oldenburg",
+      "description": "Entwicklung einer Common Data Environment <strong>CDE</strong> für BIM-basierte Architekturprojekte. Fullstack-Entwicklung mit <strong>Spring Boot</strong> im Backend und <strong>Angular</strong> im Frontend, Konzeption und Implementierung von Cloud-Architekturen in Microsoft Azure sowie enge Zusammenarbeit mit Kunden zur Integration der CDE-Plattform."
+    },
+    {
+      "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
+      "role": "Softwareentwickler",
+      "meta": "02.2021 – 07.2022 | Hannover",
+      "description": "Im Rahmen des Forschungsprojekts ‚Generalfabrik 4.0' der Leibniz Universität Hannover Entwicklung von Steuerungssystemen für Industrie 4.0 und ‚Dark Factory' Konzepte sowie hardware-nahe Programmierung für industrielle Lasersysteme."
+    },
+    {
+      "company": "bluebiz solutions GmbH",
+      "role": "Werkstudent Softwareentwicklung",
+      "meta": "07.2020 – 02.2021 | Oldenburg",
+      "description": "Fullstack-Entwicklung des Manufacturing Execution Systems <strong>SmartMES</strong> mit eigenständiger Feature-Entwicklung von Konzeption bis Umsetzung auf Basis von Spring Boot und Angular."
+    },
+    {
+      "company": "Lufthansa Industry Solutions",
+      "role": "Werkstudent Softwareentwicklung",
+      "meta": "07.2016 – 07.2020 | Oldenburg",
+      "description": "Entwicklung verschiedener Enterprise-Anwendungen sowie Aufbau und Optimierung von <strong>CI/CD-Pipelines</strong>. Linux-basierte Server-Administration und DevOps sowie agile Entwicklung in <strong>Scrum-Teams</strong>."
+    }
+  ]
+}
