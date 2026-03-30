@@ -53,7 +53,6 @@
       "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover richtete ich das <strong>Manufacturing Execution System SmartMES</strong> auf <strong>Linux</strong>-Servern im Baremetal-Betrieb ein und übernahm die Administration der Server-Infrastruktur als Grundlage für <strong>Industrie 4.0</strong>-Prozesse. Parallel dazu entwickelte ich mit <strong>Spring Boot</strong> und <strong>Angular</strong> eine interne Anwendung zur Verwaltung von Board-Firmware-Images, die das zuverlässige Software-Update von Embedded-Systemen wie <strong>Raspberry Pi</strong> automatisierte. Darüber hinaus war ich an der Entwicklung eines autonomen Roboters beteiligt, der mit einem <strong>LiDAR</strong>-Scanner ausgestattet war und Werkstattflächen dreidimensional erfasste, als Grundlage für <em>Dark Factory</em>-Konzepte, in denen Fertigungsprozesse vollständig ohne menschliche Eingriffe ablaufen."
     },
     {
-      "pageBreakBefore": true,
       "company": "bluebiz solutions GmbH",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2020 – 02.2021 | Oldenburg",

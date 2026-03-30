@@ -320,15 +320,6 @@ body {
     margin-bottom: 22px;
   }
 
-  .page-break {
-    break-before: page;
-    page-break-before: always;
-  }
-
-  .page-break + .exp-item {
-    margin-top: 28px;
-  }
-
   .section-header {
     break-after: avoid;
     page-break-after: avoid;
