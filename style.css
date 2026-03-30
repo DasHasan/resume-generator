@@ -267,22 +267,71 @@ body {
 @media print {
   html, body {
     width: 210mm;
-    height: 297mm;
-    max-height: 297mm;
-    min-height: 0;
     background: none;
     padding: 0;
     margin: 0;
-    overflow: hidden;
     display: block;
   }
 
+  /* Dark sidebar strip on every page — fixed pseudo-element tiles across all pages in Chrome */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 79.8mm;
+    height: 100%;
+    background: #1c2b36;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
   .resume {
+    display: block;
+    position: relative;
     width: 210mm;
-    height: 297mm;
-    min-height: 0;
+    height: auto;
     box-shadow: none;
+    background: transparent;
+  }
+
+  .sidebar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 79.8mm;
+    height: 297mm; /* content on page 1 only */
+    overflow: hidden;
+  }
+
+  .content {
+    margin-left: 79.8mm;
+    display: block;
+  }
+
+  /* Now that content is in normal block flow, fragmentation works */
+  .experience-list {
+    display: block;
+  }
+
+  .exp-item {
+    break-inside: avoid;
     page-break-inside: avoid;
+    margin-bottom: 22px;
+  }
+
+  .page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .page-break + .exp-item {
+    margin-top: 28px;
+  }
+
+  .section-header {
+    break-after: avoid;
+    page-break-after: avoid;
   }
 
   /* Force background colors & images to print (blocked by default in most browsers) */
