@@ -72,7 +72,6 @@ function renderContent(content, data) {
 
     <div class="experience-list">
       ${data.experience.map(e => `
-        ${e.pageBreakBefore ? '<div class="page-break"></div>' : ''}
         <div class="exp-item">
           <h3 class="exp-company">${e.company}</h3>
           <p class="exp-role">${e.role}</p>
