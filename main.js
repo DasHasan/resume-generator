@@ -65,6 +65,13 @@ function renderSidebar(sidebar, data) {
 
 function renderContent(content, data) {
   content.innerHTML = `
+    ${data.summary ? `
+    <div class="section-header">
+      <i class="section-icon fa-solid fa-user"></i>
+      PROFIL
+    </div>
+    <p class="summary">${data.summary}</p>
+    ` : ''}
     <div class="section-header">
       <i class="section-icon fa-solid fa-briefcase"></i>
       BERUFSERFAHRUNG
