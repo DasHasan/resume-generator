@@ -2,6 +2,7 @@
   "name": "Hasan Celik",
   "jobTitle": "Senior Software Engineer",
   "photo": "image.jpg",
+  "summary": "Senior Software Engineer mit 9 Jahren Erfahrung in der Entwicklung und Ablösung komplexer Enterprise-Systeme. Schwerpunkte: Java/Spring Boot, Cloud-Architekturen (AWS, Azure), Microservice-Design und agile Softwareentwicklung. Erfahren in der direkten Abstimmung mit Auftraggebern und der eigenständigen Verantwortung von Architekturentscheidungen.",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
     { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
@@ -18,7 +19,8 @@
       "bullets": [
         "Schwerpunkt: Verteilte Systeme und Microservices",
         "Bachelorarbeit: \"Verarbeitung großer Datenmengen mit Apache Kafka und Odysseus\"",
-        "Tutor für Java-Programmierkurs"
+        "Tutor für Java-Programmierkurs",
+        "Parallel als Werkstudent bei Lufthansa Industry Solutions tätig (2016–2020)"
       ]
     },
     {
@@ -37,13 +39,13 @@
       "company": "Hellmann Worldwide Logistics",
       "role": "Senior Softwareentwickler",
       "meta": "05.2025 – heute | Hamburg",
-      "description": "Hellmann Worldwide Logistics setzt für seine europaweite Rechnungsstellung auf eine jahrzehntealte <strong>IBM iSeries</strong>-Plattform. Als architektonischer Leiter des Teams <strong>Invoice &amp; Settlement</strong> verantworte ich deren vollständige Ablösung durch eine skalierbare <strong>Microservice</strong>-Architektur mit europaweitem Rollout-Scope. Ich treffe die zentralen Technologieentscheidungen, setze sie als Fullstack-Entwickler selbst um und trage die DevOps-Verantwortung für eine AWS-Infrastruktur aus <strong>EKS</strong>, <strong>RDS</strong> und <strong>Terraform</strong>-provisionierten Ressourcen. Deployments laufen vollautomatisiert über <strong>GitLab CI/CD</strong> nach dem <strong>GitOps</strong>-Prinzip. Die Migration erfolgt schrittweise ohne Betriebsunterbrechung, in enger Abstimmung mit 5 weiteren Entwicklungsteams."
+      "description": "Hellmann Worldwide Logistics setzt für seine europaweite Rechnungsstellung auf eine jahrzehntealte <strong>IBM iSeries</strong>-Plattform. Als architektonischer Leiter des Teams <strong>Invoice &amp; Settlement</strong> verantworte ich deren vollständige Ablösung durch eine skalierbare <strong>Microservice</strong>-Architektur mit europaweitem Rollout-Scope. Ich treffe die zentralen Technologieentscheidungen, setze sie als Fullstack-Entwickler selbst um und trage die DevOps-Verantwortung für eine AWS-Infrastruktur aus <strong>EKS</strong>, <strong>RDS</strong> und <strong>Terraform</strong>-provisionierten Ressourcen. Deployments laufen vollautomatisiert über <strong>GitLab CI/CD</strong> nach dem <strong>GitOps</strong>-Prinzip. Die Migration erfolgt schrittweise ohne Betriebsunterbrechung, in enger Abstimmung mit 5 weiteren Entwicklungsteams im agilen Projektvorgehen."
     },
     {
       "company": "vrame Consult GmbH",
       "role": "Softwareentwickler",
       "meta": "07.2022 – 05.2025 | Oldenburg",
-      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: eigenständige Architektur und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, von der technischen Konzeption bis zur direkten Abstimmung mit den Auftraggebern."
+      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: eigenständige Architektur und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, inklusive Anforderungsaufnahme beim Kunden und Präsentation der Architekturentscheidungen im Projektverlauf."
     },
     {
       "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
@@ -61,7 +63,7 @@
       "company": "Lufthansa Industry Solutions",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2016 – 07.2020 | Oldenburg",
-      "description": "Vier Jahre Projekterfahrung in Enterprise-Umgebungen. Prägendst: das <strong>WLTP</strong>-Projekt für <strong>Volkswagen</strong>, einer der ersten Entwickler, vollständiger Aufbau des <strong>CI/CD</strong>-Prozesses mit <strong>Jenkins</strong> und <strong>Bamboo</strong> (<strong>Spring Boot</strong>, <strong>Angular</strong>). Parallel: Fullstack-Entwicklung bei <strong>AVIATAR</strong>, der Predictive-Maintenance-Plattform für die Luftfahrt (<strong>Spring Boot</strong>, <strong>Angular</strong>, <strong>OpenShift</strong>). Außerdem: <strong>LH-Quiz</strong>, ein <strong>React</strong> / <strong>Kotlin</strong>-basiertes Onboarding-Tool."
+      "description": "Vier Jahre Projekterfahrung in Enterprise-Umgebungen. Leitprojekt: das <strong>WLTP</strong>-Projekt für <strong>Volkswagen</strong>, einer der ersten Entwickler, vollständiger Aufbau des <strong>CI/CD</strong>-Prozesses mit <strong>Jenkins</strong> und <strong>Bamboo</strong> (<strong>Spring Boot</strong>, <strong>Angular</strong>). Parallel: Fullstack-Entwicklung bei <strong>AVIATAR</strong>, der Predictive-Maintenance-Plattform für die Luftfahrt (<strong>Spring Boot</strong>, <strong>Angular</strong>, <strong>OpenShift</strong>). Außerdem: <strong>LH-Quiz</strong>, ein <strong>React</strong> / <strong>Kotlin</strong>-basiertes Onboarding-Tool."
     }
   ]
 }
