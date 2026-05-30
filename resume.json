@@ -1,6 +1,6 @@
 {
   "name": "Hasan Celik",
-  "jobTitle": "Senior Software Engineer<br>Never trust anything that comes from the client. - ancient proverb",
+  "jobTitle": "Senior Software Engineer",
   "photo": "image.jpg",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
@@ -36,32 +36,32 @@
     {
       "company": "Hellmann Worldwide Logistics",
       "role": "Senior Softwareentwickler",
-      "meta": "05.2025 | Hamburg",
-      "description": "Hellmann Worldwide Logistics setzt für seine Rechnungsstellung auf eine jahrzehntealte <strong>IBM iSeries</strong>-Plattform. Als architektonischer Leiter des Teams <strong>Invoice &amp; Settlement</strong> verantworte ich deren vollständige Ablösung durch eine skalierbare <strong>Microservice</strong>-Architektur, die nach Fertigstellung europaweit eingesetzt wird. Ich treffe die zentralen Technologieentscheidungen, setze sie als Fullstack-Entwickler selbst um und trage die DevOps-Verantwortung für eine AWS-Infrastruktur aus <strong>EKS</strong>, <strong>RDS</strong> und <strong>Terraform</strong>-provisionierten Ressourcen. Der gesamte Deployment-Prozess läuft vollständig automatisiert über <strong>GitLab CI/CD</strong> nach dem <strong>GitOps</strong>-Prinzip. Die Migration erfolgt schrittweise und ohne Betriebsunterbrechung, in enger Abstimmung mit 5 weiteren Entwicklungsteams."
+      "meta": "05.2025 – heute | Hamburg",
+      "description": "Hellmann Worldwide Logistics setzt für seine europaweite Rechnungsstellung auf eine jahrzehntealte <strong>IBM iSeries</strong>-Plattform. Als architektonischer Leiter des Teams <strong>Invoice &amp; Settlement</strong> verantworte ich deren vollständige Ablösung durch eine skalierbare <strong>Microservice</strong>-Architektur mit europaweitem Rollout-Scope. Ich treffe die zentralen Technologieentscheidungen, setze sie als Fullstack-Entwickler selbst um und trage die DevOps-Verantwortung für eine AWS-Infrastruktur aus <strong>EKS</strong>, <strong>RDS</strong> und <strong>Terraform</strong>-provisionierten Ressourcen. Deployments laufen vollautomatisiert über <strong>GitLab CI/CD</strong> nach dem <strong>GitOps</strong>-Prinzip. Die Migration erfolgt schrittweise ohne Betriebsunterbrechung, in enger Abstimmung mit 5 weiteren Entwicklungsteams."
     },
     {
       "company": "vrame Consult GmbH",
       "role": "Softwareentwickler",
       "meta": "07.2022 – 05.2025 | Oldenburg",
-      "description": "Bei vrame Consult entwickelte ich an einem <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Architektur- und Bauprojekte. Die Plattform basierte auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong> und lief auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Der prägnanteste Beitrag war ein eigenständiger <strong>C#</strong>-Microservice, den ich von Grund auf konzipierte und implementierte. Er automatisierte die serverseitige Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien in webfähige Formate, eine kundenspezifische Anforderung, die enge Abstimmung mit den jeweiligen Auftraggebern erforderte."
+      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte — eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: eigenständige Architektur und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien — von der technischen Konzeption bis zur direkten Abstimmung mit den Auftraggebern."
     },
     {
       "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
       "role": "Softwareentwickler",
       "meta": "02.2021 – 07.2022 | Hannover",
-      "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover verantwortete ich den Aufbau und Betrieb des <strong>Manufacturing Execution Systems SmartMES</strong> auf <strong>Linux</strong>-Baremetal-Servern als technische Grundlage für vollautomatisierte <strong>Industrie 4.0</strong>-Prozesse. Daneben entwickelte ich eine <strong>Spring Boot</strong> / <strong>Angular</strong>-Anwendung, die Firmware-Updates auf <strong>Raspberry Pi</strong>-basierten Embedded-Systemen automatisierte. Ich steuerte außerdem Softwarekomponenten zu einem autonomen Roboter mit <strong>LiDAR</strong>-Scanner bei, der Werkstattflächen dreidimensional erfasste und als Grundlage für <em>Dark Factory</em>-Konzepte diente, in denen Fertigungsprozesse ohne menschliches Eingreifen ablaufen."
+      "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover verantwortete ich den Aufbau und Betrieb des <strong>Manufacturing Execution Systems SmartMES</strong> auf <strong>Linux</strong>-Baremetal-Servern als technische Grundlage für vollautomatisierte <strong>Industrie 4.0</strong>-Prozesse. Daneben entwickelte ich eine <strong>Spring Boot</strong> / <strong>Angular</strong>-Anwendung, die Firmware-Updates auf <strong>Raspberry Pi</strong>-basierten Embedded-Systemen automatisierte. Ich steuerte außerdem Softwarekomponenten zu einem autonomen Roboter mit <strong>LiDAR</strong>-Scanner bei, der Werkstattflächen dreidimensional erfasste und als Grundlage für <em>Dark Factory</em>-Konzepte diente."
     },
     {
       "company": "bluebiz solutions GmbH",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2020 – 02.2021 | Oldenburg",
-      "description": "Als Werkstudent bei bluebiz solutions arbeitete ich an der Weiterentwicklung von <strong>SmartMES</strong>, einer <strong>Spring Boot</strong> / <strong>Angular</strong>-Plattform zur Steuerung industrieller Fertigungsprozesse. Ich konzipierte und implementierte neue Planungslogiken für die Auftragssteuerung und arbeitete am Plugin-System der Plattform, einem Mechanismus für lose gekoppelte, flexibel erweiterbare Module. Der Deployment-Prozess lief über <strong>GitLab CI/CD</strong> und <strong>Kubernetes</strong>."
+      "description": "Weiterentwicklung von <strong>SmartMES</strong>, einer <strong>Spring Boot</strong> / <strong>Angular</strong>-Plattform zur Steuerung industrieller Fertigungsprozesse. Konzeption neuer Planungslogiken für die Auftragssteuerung und Erweiterung des modularen Plugin-Systems für lose gekoppelte, flexibel erweiterbare Module. Deployment über <strong>GitLab CI/CD</strong> und <strong>Kubernetes</strong>."
     },
     {
       "company": "Lufthansa Industry Solutions",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2016 – 07.2020 | Oldenburg",
-      "description": "Über vier Jahre als Werkstudent bei Lufthansa Industry Solutions sammelte ich Erfahrung quer durch anspruchsvolle Industrieprojekte. Am prägendsten war das <strong>WLTP</strong>-Projekt für <strong>Volkswagen</strong>, eine der ersten softwareseitigen Umsetzungen der neuen EU-Verbrauchstest-Richtlinie, an der ich als einer der ersten Entwickler von Tag eins mitwirkte und den gesamten <strong>CI/CD</strong>-Prozess mit <strong>Jenkins</strong> und <strong>Bamboo</strong> von Grund auf aufbaute. Parallel war ich als Fullstack-Entwickler im Team von <strong>AVIATAR</strong> tätig, der Predictive-Maintenance-Plattform für die Luftfahrt (<strong>Spring Boot</strong>, <strong>Angular</strong>, <strong>OpenShift</strong>). Daneben entstand <strong>LH-Quiz</strong>, ein <strong>React</strong> / <strong>Kotlin</strong>-basiertes Onboarding-Tool für neue Mitarbeiter."
+      "description": "Vier Jahre Projekterfahrung in Enterprise-Umgebungen. Prägendst: das <strong>WLTP</strong>-Projekt für <strong>Volkswagen</strong> — einer der ersten Entwickler, vollständiger Aufbau des <strong>CI/CD</strong>-Prozesses mit <strong>Jenkins</strong> und <strong>Bamboo</strong> (<strong>Spring Boot</strong>, <strong>Angular</strong>). Parallel: Fullstack-Entwicklung bei <strong>AVIATAR</strong>, der Predictive-Maintenance-Plattform für die Luftfahrt (<strong>Spring Boot</strong>, <strong>Angular</strong>, <strong>OpenShift</strong>). Außerdem: <strong>LH-Quiz</strong>, ein <strong>React</strong> / <strong>Kotlin</strong>-basiertes Onboarding-Tool."
     }
   ]
 }
