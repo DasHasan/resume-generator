@@ -43,7 +43,7 @@
       "company": "vrame Consult GmbH",
       "role": "Softwareentwickler",
       "meta": "07.2022 – 05.2025 | Oldenburg",
-      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte — eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: eigenständige Architektur und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien — von der technischen Konzeption bis zur direkten Abstimmung mit den Auftraggebern."
+      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: eigenständige Architektur und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, von der technischen Konzeption bis zur direkten Abstimmung mit den Auftraggebern."
     },
     {
       "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
@@ -61,7 +61,7 @@
       "company": "Lufthansa Industry Solutions",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2016 – 07.2020 | Oldenburg",
-      "description": "Vier Jahre Projekterfahrung in Enterprise-Umgebungen. Prägendst: das <strong>WLTP</strong>-Projekt für <strong>Volkswagen</strong> — einer der ersten Entwickler, vollständiger Aufbau des <strong>CI/CD</strong>-Prozesses mit <strong>Jenkins</strong> und <strong>Bamboo</strong> (<strong>Spring Boot</strong>, <strong>Angular</strong>). Parallel: Fullstack-Entwicklung bei <strong>AVIATAR</strong>, der Predictive-Maintenance-Plattform für die Luftfahrt (<strong>Spring Boot</strong>, <strong>Angular</strong>, <strong>OpenShift</strong>). Außerdem: <strong>LH-Quiz</strong>, ein <strong>React</strong> / <strong>Kotlin</strong>-basiertes Onboarding-Tool."
+      "description": "Vier Jahre Projekterfahrung in Enterprise-Umgebungen. Prägendst: das <strong>WLTP</strong>-Projekt für <strong>Volkswagen</strong>, einer der ersten Entwickler, vollständiger Aufbau des <strong>CI/CD</strong>-Prozesses mit <strong>Jenkins</strong> und <strong>Bamboo</strong> (<strong>Spring Boot</strong>, <strong>Angular</strong>). Parallel: Fullstack-Entwicklung bei <strong>AVIATAR</strong>, der Predictive-Maintenance-Plattform für die Luftfahrt (<strong>Spring Boot</strong>, <strong>Angular</strong>, <strong>OpenShift</strong>). Außerdem: <strong>LH-Quiz</strong>, ein <strong>React</strong> / <strong>Kotlin</strong>-basiertes Onboarding-Tool."
     }
   ]
 }
