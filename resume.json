@@ -1,8 +1,8 @@
 {
   "name": "Hasan Celik",
-  "jobTitle": "Senior Software Engineer",
+  "jobTitle": "Senior Software Architect",
   "photo": "image.jpg",
-  "summary": "Senior Software Engineer mit 9 Jahren Erfahrung in Konzeption und Umsetzung komplexer Enterprise-Systeme. Schwerpunkte: Java/Spring Boot, Cloud-Architekturen (AWS, Azure), Legacy Modernization und Microservice-Design. Ich übernehme in Projekten routinemäßig Verantwortung für technische Entscheidungen und Architektur, in direkter Abstimmung mit Auftraggebern und Stakeholdern.",
+  "summary": "Software-Architekt mit 9 Jahren Erfahrung in der Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich treffe Architekturentscheidungen und verantworte deren Umsetzung, in direkter Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
     { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
