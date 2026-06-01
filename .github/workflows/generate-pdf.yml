@@ -5,6 +5,9 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   generate-pdf:
     runs-on: ubuntu-latest
@@ -29,9 +32,11 @@ jobs:
       - name: Generate PDF
         run: npm run generate-pdf
 
-      - name: Upload PDF artifact
-        uses: actions/upload-artifact@v4
+      - name: Release PDF
+        uses: softprops/action-gh-release@v2
         with:
-          name: resume-pdf
-          path: resume.pdf
-          retention-days: 30
+          tag_name: latest
+          name: Resume (aktuell)
+          body: Automatisch generiert beim letzten Push auf main.
+          make_latest: true
+          files: resume.pdf
