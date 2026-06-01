@@ -269,7 +269,7 @@ body {
 /* Tell the browser the page is A4 with no margins */
 @page {
   size: A4 portrait;
-  margin: 0;
+  margin: 12mm 0 0 0;
 }
 
 @media print {
@@ -315,6 +315,7 @@ body {
   .content {
     margin-left: 79.8mm;
     display: block;
+    padding-top: 0;
   }
 
   /* Now that content is in normal block flow, fragmentation works */
