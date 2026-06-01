@@ -2,7 +2,7 @@
   "name": "Hasan Celik",
   "jobTitle": "Senior Software Architect",
   "photo": "image.jpg",
-  "summary": "Software-Architekt mit 9 Jahren Erfahrung in der Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich übernehme architektonische Gesamtverantwortung: von der Technologiestrategie und Systementscheidung über die Umsetzung bis zur direkten Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
+  "summary": "Software-Architekt mit 9 Jahren Erfahrung in der Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich treffe Architekturentscheidungen und verantworte deren Umsetzung, in direkter Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
     { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
@@ -45,7 +45,7 @@
       "company": "vrame Consult GmbH",
       "role": "Softwareentwickler",
       "meta": "07.2022 – 05.2025 | Oldenburg",
-      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: Anforderungsaufnahme beim Kunden, eigenständige Architekturentscheidung und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, mit direkter Verantwortung für die Kundenkommunikation und Präsentation der Technologieentscheidungen im Projektverlauf."
+      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: Anforderungsaufnahme beim Kunden, eigenständige Architekturentscheidung und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, inklusive Kundengespräche und Präsentation der Architekturentscheidungen im Projektverlauf."
     },
     {
       "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
