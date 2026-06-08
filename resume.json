@@ -2,7 +2,7 @@
   "name": "Hasan Celik",
   "jobTitle": "Senior Software Architect",
   "photo": "image.jpg",
-  "summary": "Fullstack-Entwickler, seit 2016 in der Softwareentwicklung tätig – zuhause im Frontend (Angular, Vue, TypeScript) wie im Backend (Spring Boot, Kotlin, C#). Ich setze Anwendungen end-to-end um: von der Benutzeroberfläche über die Geschäftslogik bis zum Betrieb in der Cloud (AWS, Azure). Aus zahlreichen Modernisierungs- und Microservice-Projekten bringe ich zusätzlich ein fundiertes Architekturverständnis mit, das ich direkt in der täglichen Entwicklungsarbeit einsetze.",
+  "summary": "Software-Architekt und Fullstack-Entwickler, seit 2016 in der Softwareentwicklung tätig, mit Schwerpunkt auf Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich treffe Architekturentscheidungen und verantworte deren Umsetzung, in direkter Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Fullstack-Entwicklung, Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
     { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
