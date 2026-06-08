@@ -1,15 +1,14 @@
 {
   "name": "Hasan Celik",
-  "jobTitle": "Senior Fullstack-Entwickler · Schwerpunkt Frontend",
+  "jobTitle": "Senior Software Architect",
   "photo": "image.jpg",
-  "summary": "Senior-Entwickler mit <strong>Frontend</strong>-Schwerpunkt, seit 2016 in der Softwareentwicklung tätig. Ich baue robuste <strong>Single-Page-Anwendungen</strong> mit <strong>Vue 3</strong>, <strong>Angular</strong> und <strong>React</strong> in <strong>TypeScript</strong> und <strong>Tailwind CSS</strong> und bringe als Fullstack-Entwickler die End-to-End-Perspektive bis ins JVM-Backend (<strong>Kotlin</strong>, <strong>Spring Boot</strong>) mit. Dank meiner Architekturerfahrung etabliere ich Strukturen und Best Practices direkt in der Frontend-Codebasis. Fließend in Deutsch und Englisch.",
+  "summary": "Software-Architekt, seit 2016 in der Softwareentwicklung tätig, mit Schwerpunkt auf Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich treffe Architekturentscheidungen und verantworte deren Umsetzung, in direkter Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
     { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
     { "icon": "fa-solid fa-location-dot",    "text": "Tarpenbekstraße 62, 20251 Hamburg" },
     { "icon": "fa-brands fa-linkedin",       "text": "linkedin.com/in/hasan-celik-412681117" },
     { "icon": "fa-brands fa-xing",           "text": "xing.com/profile/Hasan_Celik80" },
-    { "icon": "fa-solid fa-language",        "text": "Deutsch & Englisch (fließend)" },
     { "icon": "fa-solid fa-cake-candles",    "text": "18.11.1992" }
   ],
   "education": [
@@ -40,25 +39,25 @@
       "company": "Hellmann Worldwide Logistics",
       "role": "Senior Softwareentwickler",
       "meta": "05.2025 – heute | Hamburg",
-      "description": "Hellmann Worldwide Logistics setzt für seine europaweite Rechnungsstellung auf eine jahrzehntealte <strong>IBM iSeries</strong>-Plattform. Als architektonischer Leiter des Teams <strong>Invoice &amp; Settlement</strong> verantworte ich deren vollständige Modernisierung: Technologiestrategie, Systemschnitt und Ablösung durch eine skalierbare <strong>Microservice</strong>-Architektur mit europaweitem Rollout-Scope. Die zentralen Architektur- und Technologieentscheidungen liegen in meiner Verantwortung: von der fachlichen Konzeption bis zur technischen Umsetzung als Fullstack-Entwickler – inklusive der neuen Frontends in <strong>TypeScript</strong> und <strong>Tailwind CSS</strong> – und DevOps-Verantwortlicher für eine <strong>AWS</strong>-Infrastruktur aus <strong>EKS</strong>, <strong>RDS</strong> und <strong>Terraform</strong>-provisionierten Ressourcen. Deployments laufen vollautomatisiert über <strong>GitLab CI/CD</strong> nach dem <strong>GitOps</strong>-Prinzip. Die Migration erfolgt schrittweise ohne Betriebsunterbrechung, in enger Abstimmung mit 5 weiteren Entwicklungsteams im agilen Projektvorgehen."
+      "description": "Hellmann Worldwide Logistics setzt für seine europaweite Rechnungsstellung auf eine jahrzehntealte <strong>IBM iSeries</strong>-Plattform. Als architektonischer Leiter des Teams <strong>Invoice &amp; Settlement</strong> verantworte ich deren vollständige Modernisierung: Technologiestrategie, Systemschnitt und Ablösung durch eine skalierbare <strong>Microservice</strong>-Architektur mit europaweitem Rollout-Scope. Die zentralen Architektur- und Technologieentscheidungen liegen in meiner Verantwortung: von der fachlichen Konzeption bis zur technischen Umsetzung als Fullstack-Entwickler und DevOps-Verantwortlicher für eine <strong>AWS</strong>-Infrastruktur aus <strong>EKS</strong>, <strong>RDS</strong> und <strong>Terraform</strong>-provisionierten Ressourcen. Deployments laufen vollautomatisiert über <strong>GitLab CI/CD</strong> nach dem <strong>GitOps</strong>-Prinzip. Die Migration erfolgt schrittweise ohne Betriebsunterbrechung, in enger Abstimmung mit 5 weiteren Entwicklungsteams im agilen Projektvorgehen."
     },
     {
       "company": "vrame Consult GmbH",
       "role": "Softwareentwickler",
       "meta": "07.2022 – 05.2025 | Oldenburg",
-      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> (<strong>TypeScript</strong>, <strong>Tailwind CSS</strong>) und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: Anforderungsaufnahme beim Kunden, eigenständige Architekturentscheidung und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, inklusive Kundengespräche und Präsentation der Architekturentscheidungen im Projektverlauf."
+      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> (<strong>Tailwind CSS</strong>) und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: Anforderungsaufnahme beim Kunden, eigenständige Architekturentscheidung und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, inklusive Kundengespräche und Präsentation der Architekturentscheidungen im Projektverlauf."
     },
     {
       "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
       "role": "Softwareentwickler",
       "meta": "02.2021 – 07.2022 | Hannover",
-      "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover verantwortete ich den Aufbau und Betrieb des <strong>Manufacturing Execution Systems SmartMES</strong> auf <strong>Linux</strong>-Baremetal-Servern als technische Grundlage für vollautomatisierte <strong>Industrie 4.0</strong>-Prozesse. Daneben baute ich die <strong>Single-Page-Weboberfläche</strong> zur automatisierten Firmware-Verteilung auf <strong>Raspberry Pi</strong>-basierten Embedded-Systemen – mit <strong>Vue 3</strong> und <strong>Angular</strong> in <strong>TypeScript</strong> und <strong>Tailwind CSS</strong>, angebunden an ein <strong>Spring Boot</strong>-Backend. Ich steuerte außerdem Softwarekomponenten zu einem autonomen Roboter mit <strong>LiDAR</strong>-Scanner bei, der Werkstattflächen dreidimensional erfasste und als Grundlage für <em>Dark Factory</em>-Konzepte diente."
+      "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover verantwortete ich den Aufbau und Betrieb des <strong>Manufacturing Execution Systems SmartMES</strong> auf <strong>Linux</strong>-Baremetal-Servern als technische Grundlage für vollautomatisierte <strong>Industrie 4.0</strong>-Prozesse. Daneben entwickelte ich eine <strong>Spring Boot</strong> / <strong>Vue 3</strong> / <strong>Angular</strong>-Anwendung mit <strong>Tailwind CSS</strong>, die Firmware-Updates auf <strong>Raspberry Pi</strong>-basierten Embedded-Systemen automatisierte. Ich steuerte außerdem Softwarekomponenten zu einem autonomen Roboter mit <strong>LiDAR</strong>-Scanner bei, der Werkstattflächen dreidimensional erfasste und als Grundlage für <em>Dark Factory</em>-Konzepte diente."
     },
     {
       "company": "bluebiz solutions GmbH",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2020 – 02.2021 | Oldenburg",
-      "description": "Weiterentwicklung von <strong>SmartMES</strong>, einer <strong>Spring Boot</strong> / <strong>Angular</strong>-Plattform zur Steuerung industrieller Fertigungsprozesse. Konzeption neuer Planungslogiken für die Auftragssteuerung und Erweiterung des modularen Plugin-Systems für lose gekoppelte, flexibel erweiterbare Module. Deployment über <strong>GitLab CI/CD</strong> und <strong>Kubernetes</strong>."
+      "description": "Weiterentwicklung von <strong>SmartMES</strong>, einer <strong>Spring Boot</strong> / <strong>Angular</strong>-Plattform (<strong>Tailwind CSS</strong>) zur Steuerung industrieller Fertigungsprozesse. Konzeption neuer Planungslogiken für die Auftragssteuerung und Erweiterung des modularen Plugin-Systems für lose gekoppelte, flexibel erweiterbare Module. Deployment über <strong>GitLab CI/CD</strong> und <strong>Kubernetes</strong>."
     },
     {
       "company": "Lufthansa Industry Solutions",
