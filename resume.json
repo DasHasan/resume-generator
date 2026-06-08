@@ -2,7 +2,7 @@
   "name": "Hasan Celik",
   "jobTitle": "Senior Software Architect",
   "photo": "image.jpg",
-  "summary": "Software-Architekt, seit 2016 in der Softwareentwicklung tätig, mit Schwerpunkt auf Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich treffe Architekturentscheidungen und verantworte deren Umsetzung, in direkter Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
+  "summary": "Software-Architekt und Fullstack-Entwickler, seit 2016 in der Softwareentwicklung tätig, mit Schwerpunkt auf Konzeption, Modernisierung und Ablösung komplexer Enterprise-Systeme. Ich treffe Architekturentscheidungen und verantworte deren Umsetzung, in direkter Abstimmung mit Auftraggebern und Stakeholdern. Schwerpunkte: Fullstack-Entwicklung, Distributed Systems, Cloud-Architekturen (AWS, Azure), Legacy Modernization und domänengetriebener Microservice-Schnitt.",
   "contact": [
     { "icon": "fa-solid fa-envelope",       "text": "hasan.celik1501@gmail.com" },
     { "icon": "fa-solid fa-phone",           "text": "01765 7966851" },
@@ -45,19 +45,19 @@
       "company": "vrame Consult GmbH",
       "role": "Softwareentwickler",
       "meta": "07.2022 – 05.2025 | Oldenburg",
-      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: Anforderungsaufnahme beim Kunden, eigenständige Architekturentscheidung und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, inklusive Kundengespräche und Präsentation der Architekturentscheidungen im Projektverlauf."
+      "description": "Konzeption und Umsetzung eines <em>Common Data Environment</em> (<strong>CDE</strong>) für BIM-basierte Bauprojekte, eine kundenspezifisch deploybare Plattform auf <strong>Spring Boot</strong>, <strong>Angular</strong> (<strong>Tailwind CSS</strong>) und <strong>MySQL</strong>, betrieben auf <strong>Azure</strong> mit <strong>AKS</strong>, <strong>Blob Storage</strong> und <strong>Entra ID</strong>. Kernbeitrag: Anforderungsaufnahme beim Kunden, eigenständige Architekturentscheidung und Implementierung eines <strong>C#</strong>-Microservices zur serverseitigen Konvertierung von <strong>AutoCAD</strong>-, <strong>Revit</strong>- und <strong>MicroStation</strong>-Dateien, inklusive Kundengespräche und Präsentation der Architekturentscheidungen im Projektverlauf."
     },
     {
       "company": "Vision Lasertechnik für Forschung und Industrie GmbH",
       "role": "Softwareentwickler",
       "meta": "02.2021 – 07.2022 | Hannover",
-      "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover verantwortete ich den Aufbau und Betrieb des <strong>Manufacturing Execution Systems SmartMES</strong> auf <strong>Linux</strong>-Baremetal-Servern als technische Grundlage für vollautomatisierte <strong>Industrie 4.0</strong>-Prozesse. Daneben entwickelte ich eine <strong>Spring Boot</strong> / <strong>Angular</strong>-Anwendung, die Firmware-Updates auf <strong>Raspberry Pi</strong>-basierten Embedded-Systemen automatisierte. Ich steuerte außerdem Softwarekomponenten zu einem autonomen Roboter mit <strong>LiDAR</strong>-Scanner bei, der Werkstattflächen dreidimensional erfasste und als Grundlage für <em>Dark Factory</em>-Konzepte diente."
+      "description": "Im Forschungsprojekt <em>Generalfabrik 4.0</em> an der Leibniz Universität Hannover verantwortete ich den Aufbau und Betrieb des <strong>Manufacturing Execution Systems SmartMES</strong> auf <strong>Linux</strong>-Baremetal-Servern als technische Grundlage für vollautomatisierte <strong>Industrie 4.0</strong>-Prozesse. Daneben entwickelte ich eine <strong>Spring Boot</strong> / <strong>Vue</strong> / <strong>Angular</strong>-Anwendung mit <strong>Tailwind CSS</strong>, die Firmware-Updates auf <strong>Raspberry Pi</strong>-basierten Embedded-Systemen automatisierte. Ich steuerte außerdem Softwarekomponenten zu einem autonomen Roboter mit <strong>LiDAR</strong>-Scanner bei, der Werkstattflächen dreidimensional erfasste und als Grundlage für <em>Dark Factory</em>-Konzepte diente."
     },
     {
       "company": "bluebiz solutions GmbH",
       "role": "Werkstudent Softwareentwicklung",
       "meta": "07.2020 – 02.2021 | Oldenburg",
-      "description": "Weiterentwicklung von <strong>SmartMES</strong>, einer <strong>Spring Boot</strong> / <strong>Angular</strong>-Plattform zur Steuerung industrieller Fertigungsprozesse. Konzeption neuer Planungslogiken für die Auftragssteuerung und Erweiterung des modularen Plugin-Systems für lose gekoppelte, flexibel erweiterbare Module. Deployment über <strong>GitLab CI/CD</strong> und <strong>Kubernetes</strong>."
+      "description": "Weiterentwicklung von <strong>SmartMES</strong>, einer <strong>Spring Boot</strong> / <strong>Angular</strong>-Plattform (<strong>Tailwind CSS</strong>) zur Steuerung industrieller Fertigungsprozesse. Konzeption neuer Planungslogiken für die Auftragssteuerung und Erweiterung des modularen Plugin-Systems für lose gekoppelte, flexibel erweiterbare Module. Deployment über <strong>GitLab CI/CD</strong> und <strong>Kubernetes</strong>."
     },
     {
       "company": "Lufthansa Industry Solutions",
