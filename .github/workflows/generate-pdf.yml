@@ -36,7 +36,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
-          name: Resume (aktuell)
+          name: CV.pdf
           body: Automatisch generiert beim letzten Push auf main.
           make_latest: true
-          files: resume.pdf
+          files: CV.pdf
