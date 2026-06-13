@@ -5,7 +5,7 @@ const path = require('path');
 
 const PORT = 3000;
 const DIR = __dirname;
-const OUTPUT = path.join(DIR, 'resume.pdf');
+const OUTPUT = path.join(DIR, 'CV.pdf');
 
 const MIME = {
   '.html': 'text/html',
